@@ -1,0 +1,6 @@
+{
+  "name": "Stock Market Analysis Platform",
+  "description": "A premium dark-themed Stock Market Analysis Platform inspired by TradingView and Bloomberg, with live-scrolling tickers, interactive charts, real-time indicators, and AI-powered stock prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
